@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+
+id = "RedPastel"
+version = "1.2.1"
+name = "RedPastel"
+tagline = "A theme with basic red tones and a more square-ish type of look"
+maintainer = "Lucca Dániel <luccadaniel02@gmail.com>"
+type = "theme"
+
+tags = ["Dark", "High Contrast"]
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:GPL-2.0-or-later",
+]

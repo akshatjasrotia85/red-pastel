@@ -1,0 +1,8 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "Red-Pastel",
+        "Name": "Red-Pastel"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": ""
+}
